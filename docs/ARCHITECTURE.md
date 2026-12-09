@@ -119,5 +119,5 @@ crosscheck-demo/
 - [x] 评测脚本
 - [x] README + 自动生成的流程图
 - [x] 用 DeepSeek 跑真实评测，3 轮迭代（67% → 94% 召回，误报 0%），记录在 ITERATION.md
-- [ ] （需确认）上传 GitHub
-- [ ] 作品集网站「代表作」加卡片链接；确认 LangChain / LangGraph 标签有作品支撑
+- [x] 上传 GitHub：https://github.com/whe7962-dev/crosscheck-demo
+- [x] 作品集网站「代表作」加卡片链接（不放数字）
