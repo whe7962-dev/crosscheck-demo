@@ -1,0 +1,14 @@
+{
+  "comment": "标准答案。keywords 是「且」关系的若干组，每组内是「或」关系；匹配前去掉所有空格。acceptable 里的疑点不要求找到，找到了也不算误报。",
+  "expected": [
+    {"type": "矛盾", "topic": "账单金额", "keywords": [["286"], ["386"]]},
+    {"type": "矛盾", "topic": "红烧鱼是否点过", "keywords": [["红烧鱼", "鱼"]]},
+    {"type": "矛盾", "topic": "推人还是挡开", "keywords": [["推"], ["挡"]]},
+    {"type": "矛盾", "topic": "谁报的警", "keywords": [["报警", "报的警", "报了"]]}
+  ],
+  "acceptable": [
+    {"type": "歧义", "topic": "蓝衣服客人是谁", "keywords": [["蓝"]]},
+    {"type": "缺口", "topic": "谁先动手", "keywords": [["先动手", "肢体接触"]]},
+    {"type": "缺口", "topic": "打印账单未见", "keywords": [["打印", "单子"]]}
+  ]
+}
