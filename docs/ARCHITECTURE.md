@@ -2,7 +2,7 @@
 
 > 全案研析助手的简化公开版，用 LangGraph 重新实现核心思路。
 > **所有笔录均为虚构，不含任何真实案件数据。**
-> 状态：已用 DeepSeek 跑通真实评测并完成 3 轮迭代，见 ITERATION.md。
+> 状态：已用 DeepSeek 跑通真实评测并完成 3 轮迭代（连跑 4 轮合计召回 90%、误报 0%），见 ITERATION.md。
 
 ## 1. 目标
 
@@ -118,6 +118,6 @@ crosscheck-demo/
 - [x] 离线模式跑通
 - [x] 评测脚本
 - [x] README + 自动生成的流程图
-- [x] 用 DeepSeek 跑真实评测，3 轮迭代（67% → 94% 召回，误报 0%），记录在 ITERATION.md
+- [x] 用 DeepSeek 跑真实评测，3 轮迭代后连跑 4 轮：召回 90%（43/48），误报 0%（0/49），单轮 75%–100% 波动；过程见 ITERATION.md
 - [x] 上传 GitHub：https://github.com/whe7962-dev/crosscheck-demo
 - [x] 作品集网站「代表作」加卡片链接（不放数字）
